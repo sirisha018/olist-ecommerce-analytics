@@ -1,0 +1,7 @@
+delivery_bucket,order_count,avg_review_score,avg_delivery_days
+1: 0-3 days  (very fast),4746,4.48,2.2
+2: 4-7 days  (fast),21294,4.4,5.2
+3: 8-14 days (normal),40214,4.31,10.1
+4: 15-21 days (slow),17710,4.14,16.9
+5: 22-30 days (very slow),7934,3.61,24.6
+6: 30+ days  (terrible),4455,2.25,41.5
